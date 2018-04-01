@@ -17,6 +17,7 @@ npm start
 # 有用的资源
 
 ## 初级
+- [**official** getting started](https://reactjs.org/tutorial/tutorial.html)
 - [React 入门](https://hulufei.gitbooks.io/react-tutorial/content/introduction.html)
 - [React基础，帮你快速学习React](https://www.jianshu.com/p/f35ab72875de)
 - [从零搭建React全家桶框架教程](https://github.com/brickspert/blog/issues/1)

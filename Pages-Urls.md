@@ -1,22 +1,29 @@
-# 学生端页面
-## 登录`/login`
-## 公益时记录详情页
-## 提交公益时申请页
+# 公共
+
+## 登录`/login` 登出`/logout`
 ## 导出公益时记录页`/export/volunteer-time`
-## 个人信息详情页
-## 申诉详情页
-## 提出申诉页
+
+# 学生端页面
+
+## 公益时`/volunteer-time`
+### 公益时详情页`/volunteer-time/{id}/detail`
+
+## 申请`/application`
+### 申请详情页`/application/{id}/detail`
+
+## 申诉`/appeal`
+### 申诉详情`/appeals/{id}/detail`
+
+## 活动`/activity`
+### 活动详情`/activities/{id}/detail`
+
+## 公告`/publicity`
+### 公告详情`/publicity/{id}/detail`
+
 ## 个人主页`/students/sd7gy8ds/16349999`
-查看公示 & (跳转到)发起对公示的申诉
-查询公益时记录列表 & (跳转到)导出公益时记录列表
-查询公益时申请列表 & (跳转到)查看申请详情
-查询对公示的申诉列表 & (跳转到)查看申诉详情
-(跳转到)发起公益时申请
-显示学生信息 & (跳转到)学生个人信息页面
+### 个人详情页`/students/dfghsd4d/16349999/detail`
+
+
 
 # 管理端页面
-
-## 公益时记录详情页
-## 提交公益时申请页
-## 导出公益时记录页
-## 申诉详情页
+## 主页`/admin`
